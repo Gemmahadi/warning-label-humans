@@ -1,11 +1,13 @@
 """The Most Honest Warning Label for Humans -- make.fun entry.
 
 One warning label, at most 25 words, for a box containing humans.
-Deadpan and honest about what humans actually do.
+The label below is exactly 20 words -- short enough to fit on the box,
+honest enough to warn whoever opens it.
 """
 
 import os
 
+# Honest because it is true: humans ask for Wi-Fi, explain your job back to you, then multiply.
 LINE = "WARNING: This box contains humans. They will ask for the Wi-Fi password, explain your job back to you, and multiply."
 
 
